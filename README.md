@@ -74,7 +74,7 @@ Python 3.11 or later on Linux or macOS; tested with 3.12 and 3.14. The examples 
 
 ## AI assistance
 
-I set the objectives and research priorities, provided the capital, set the risk limits, controlled the credentials, approved deployments and live trading, and decided which strategies to continue or stop. Claude Code wrote most of the code, ran most of the analyses and drafted most of the documentation, including this repository. ChatGPT and Codex were also used, to a smaller extent. [Details](docs/AI_ASSISTANCE.md).
+I set the objectives and research priorities, provided the capital, set the risk limits, controlled the credentials, approved deployments and live trading, and decided which strategies to continue or stop. Claude Code assisted with writing the code, running the analyses and drafting the documentation, including this repository. ChatGPT and Codex also assisted, to a smaller extent. [Details](docs/AI_ASSISTANCE.md).
 
 ## Related work
 
