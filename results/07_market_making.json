@@ -1,0 +1,47 @@
+{
+  "evidence_type": "synthetic simulation",
+  "rows": [
+    {
+      "informed_traders": "0%",
+      "informed_fills": "0%",
+      "spread_income": 2.0,
+      "adverse_selection": 0.0,
+      "net": 2.0
+    },
+    {
+      "informed_traders": "5%",
+      "informed_fills": "17%",
+      "spread_income": 2.0,
+      "adverse_selection": -0.5,
+      "net": 1.5
+    },
+    {
+      "informed_traders": "10%",
+      "informed_fills": "30%",
+      "spread_income": 2.0,
+      "adverse_selection": -0.9,
+      "net": 1.1
+    },
+    {
+      "informed_traders": "20%",
+      "informed_fills": "49%",
+      "spread_income": 2.0,
+      "adverse_selection": -1.47,
+      "net": 0.53
+    },
+    {
+      "informed_traders": "30%",
+      "informed_fills": "63%",
+      "spread_income": 2.0,
+      "adverse_selection": -1.88,
+      "net": 0.12
+    },
+    {
+      "informed_traders": "40%",
+      "informed_fills": "72%",
+      "spread_income": 2.0,
+      "adverse_selection": -2.17,
+      "net": -0.17
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Illustrative template. Placeholders only.
+[Unit]
+Description=Order executor
+After=network-online.target time-sync.target
+Wants=network-online.target
+
+[Service]
+User=executor
+# Refuse to start unless the files on disk are exactly the reviewed release.
+ExecStartPre=/srv/example/venv/bin/python -m eventmarket.release verify /srv/example/app /srv/example/MANIFEST.json
+ExecStart=/srv/example/venv/bin/python -m example_executor
+# The credential is readable only by this service and never appears in the environment or the code.
+LoadCredential=exchange-key:/etc/example/exchange-key
+# After an unexpected stop, an order may be in doubt. A person decides whether to start again.
+Restart=no
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/srv/example/state

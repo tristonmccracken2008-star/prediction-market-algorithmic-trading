@@ -1,0 +1,9 @@
+{
+  "evidence_type": "synthetic simulation",
+  "orders_executed_by_exchange": 3,
+  "orders_sent_twice": 0,
+  "blocked_while_in_doubt": [
+    "ORDER_IN_DOUBT"
+  ],
+  "journal_matches_exchange": true
+}

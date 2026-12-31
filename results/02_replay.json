@@ -1,0 +1,9 @@
+{
+  "evidence_type": "synthetic simulation",
+  "events": 20000,
+  "duplicates_removed": 20000,
+  "digest": "b1e832f8676f129071368821bb43196b01ad2a06f63116bda0316794e498971f",
+  "orders": 734,
+  "fill_rate_50ms": 0.877,
+  "fill_rate_1s": 0.559
+}

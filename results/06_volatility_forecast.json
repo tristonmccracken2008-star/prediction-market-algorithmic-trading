@@ -1,0 +1,60 @@
+{
+  "evidence_type": "synthetic simulation",
+  "test_periods": 8000,
+  "qlike": [
+    {
+      "model": "Previous period",
+      "qlike": 1.0673,
+      "vs_ewma": 0.3987,
+      "ci_low": 0.2525,
+      "ci_high": 0.6372
+    },
+    {
+      "model": "EWMA",
+      "qlike": 0.6685,
+      "vs_ewma": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "model": "HAR",
+      "qlike": 0.5603,
+      "vs_ewma": -0.1082,
+      "ci_low": -0.1431,
+      "ci_high": -0.0673
+    }
+  ],
+  "tail_frequencies": [
+    {
+      "beyond_sd": 2,
+      "observed_pct": 5.325,
+      "normal_pct": 4.703,
+      "student_t_pct": 4.848
+    },
+    {
+      "beyond_sd": 3,
+      "observed_pct": 1.425,
+      "normal_pct": 0.29,
+      "student_t_pct": 1.587
+    },
+    {
+      "beyond_sd": 4,
+      "observed_pct": 0.55,
+      "normal_pct": 0.007,
+      "student_t_pct": 0.673
+    },
+    {
+      "beyond_sd": 5,
+      "observed_pct": 0.188,
+      "normal_pct": 0.0,
+      "student_t_pct": 0.338
+    }
+  ],
+  "student_t_minus_normal_log_loss": {
+    "mean": -0.00567,
+    "ci95": [
+      -0.00681,
+      -0.00456
+    ]
+  }
+}

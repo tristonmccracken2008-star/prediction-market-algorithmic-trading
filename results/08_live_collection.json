@@ -1,0 +1,11 @@
+{
+  "evidence_type": "synthetic simulation",
+  "received": 9982,
+  "written": 9982,
+  "dropped": 0,
+  "sequence_gaps": 18,
+  "missed_messages": 18,
+  "connections": 5,
+  "messages_lost_by_feed": 18,
+  "stored_and_verified": 9982
+}

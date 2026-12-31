@@ -1,0 +1,20 @@
+# Illustrative template. Placeholders only.
+[Unit]
+Description=Market data collector (no credentials)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=collector
+ExecStart=/srv/example/venv/bin/python -m example_collector
+Restart=always
+RestartSec=5
+MemoryMax=512M
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/srv/example/data
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,15 @@
+# Illustrative template. Placeholders only.
+[Unit]
+Description=Encrypted off-server backup
+
+[Service]
+Type=oneshot
+User=backup
+# Copy a consistent state, verify the copy, then upload it. The server may add backups but not delete them.
+ExecStart=/srv/example/bin/backup --stage --verify --upload
+TimeoutStartSec=10min
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/srv/example/backup-staging

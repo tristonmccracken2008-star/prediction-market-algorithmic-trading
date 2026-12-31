@@ -1,0 +1,45 @@
+{
+  "evidence_type": "synthetic calculation",
+  "price": 0.96,
+  "break_even_win_rate": 0.9627,
+  "no_edge_300_trades": {
+    "share_with_win_rate_at_least_97pct": 0.315,
+    "share_with_profit": 0.556
+  },
+  "trades": [
+    100,
+    200,
+    300,
+    500,
+    1000,
+    2000,
+    3000,
+    5000
+  ],
+  "power_by_true_edge_cents": {
+    "0.5": [
+      0.037,
+      0.042,
+      0.076,
+      0.115,
+      0.197,
+      0.306,
+      0.407,
+      0.598
+    ],
+    "1.0": [
+      0.063,
+      0.088,
+      0.17,
+      0.287,
+      0.527,
+      0.792,
+      0.918,
+      0.991
+    ]
+  },
+  "trades_for_80pct_power": {
+    "0.5": 8625,
+    "1.0": 2125
+  }
+}

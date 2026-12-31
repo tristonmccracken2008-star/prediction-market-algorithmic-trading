@@ -1,0 +1,24 @@
+{
+  "evidence_type": "synthetic simulation",
+  "naive_backtest": {
+    "trades": 1498,
+    "cents_per_contract": 5.08,
+    "ci95": [
+      2.59,
+      7.63
+    ],
+    "expected_value_cents": 3.78
+  },
+  "same_signals_at_true_prices": {
+    "trades": 1498,
+    "cents_per_contract": -1.84,
+    "ci95": [
+      -4.34,
+      0.72
+    ],
+    "expected_value_cents": -3.14
+  },
+  "recorded_price_unavailable_share": 1.0,
+  "feed_usable": false,
+  "note": "The true edge is zero before costs by construction."
+}

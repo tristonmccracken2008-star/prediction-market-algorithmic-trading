@@ -1,0 +1,8 @@
+{
+  "evidence_type": "synthetic simulation",
+  "rules": 200,
+  "best_p_before": 0.00244,
+  "best_p_after_holm": 0.488,
+  "placebo_draws_needed": 3999,
+  "holdout_verdict": "not supported"
+}

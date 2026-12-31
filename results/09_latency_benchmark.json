@@ -1,0 +1,35 @@
+{
+  "evidence_type": "local benchmark",
+  "machine": "Darwin arm64",
+  "python": "3.14.7",
+  "stages": {
+    "1 book update and snapshot": {
+      "n": 1000,
+      "p50_us": 5.27,
+      "p95_us": 27.34,
+      "p99_us": 50.88,
+      "max_us": 160.25
+    },
+    "2 risk decision": {
+      "n": 1000,
+      "p50_us": 21.48,
+      "p95_us": 110.04,
+      "p99_us": 212.52,
+      "max_us": 1294.88
+    },
+    "3 journal write, flushed to disk": {
+      "n": 1000,
+      "p50_us": 3953.54,
+      "p95_us": 4920.41,
+      "p99_us": 8768.59,
+      "max_us": 25365.04
+    },
+    "4 use approval": {
+      "n": 1000,
+      "p50_us": 1.44,
+      "p95_us": 7.46,
+      "p99_us": 13.58,
+      "max_us": 46.46
+    }
+  }
+}
